@@ -170,6 +170,3 @@ BlinkVoice is a prototype and not a medical device. It has not been tested with 
 - [ ] Editable phrases per patient
 - [ ] Unit tests for the blink state machine
 
-## 🙏 Acknowledgements
-
-Based on the open-source project *Blink-2-Speak*. UI redesigned and rebranded as BlinkVoice. <!-- Add the original repo link and licence here -->
