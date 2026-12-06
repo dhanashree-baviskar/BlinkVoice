@@ -170,3 +170,7 @@ BlinkVoice is a prototype and not a medical device. It has not been tested with 
 - [ ] Row/column scanning and word suggestions for faster typing
 - [ ] Editable phrases per patient
 - [ ] Unit tests for the blink state machine
+
+## Screenshot
+<img width="1920" height="984" alt="Screenshot (105)" src="https://github.com/user-attachments/assets/303e39be-7e23-4a44-a389-1d715f0dfb6a" />
+
